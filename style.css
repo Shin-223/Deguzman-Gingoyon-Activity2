@@ -1,0 +1,36 @@
+/* Buttons style - smaller width */
+button {
+    width: 20px;       /* fixed smaller width */
+    padding: 10px;      /* medium padding */
+    margin: 10px auto;  /* center horizontally */
+    display: block;     /* ensures margin auto works */
+    font-size: 14px;    
+    font-weight: 600;
+    border: none;
+    border-radius: 10px; 
+    cursor: pointer;
+    background: white;
+    color: #4a4a4a;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+    background: #f1f1f1;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Click effect */
+button:active {
+    transform: scale(0.97);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    button {
+        width: 80%;       /* responsive smaller width on mobile */
+        font-size: 12px;
+        padding: 8px;
+    }
+}
